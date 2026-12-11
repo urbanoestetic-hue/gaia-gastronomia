@@ -125,7 +125,7 @@ const G = [
 ];
 const mas = document.getElementById('masonry');
 mas.innerHTML = G.map(([f, c, cap], i) =>
-  `<div class="m-item reveal" data-cat="${c}" data-cap="${cap}" data-i="${i}"><img loading="lazy" src="assets/img/${f}.jpg" alt="${cap}"></div>`).join('');
+  `<div class="m-item reveal" data-cat="${c}" data-cap="${cap}" data-i="${i}"><img src="assets/img/${f}.jpg" alt="${cap}"></div>`).join('');
 observeReveal(mas);
 document.querySelectorAll('.filter').forEach(b => b.onclick = () => {
   document.querySelectorAll('.filter').forEach(x => x.classList.toggle('active', x === b));

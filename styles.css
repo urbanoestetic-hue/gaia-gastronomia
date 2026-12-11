@@ -431,7 +431,7 @@ body.has-scrolled .topbar{transform:translateY(-100%)}
 .wa-proof{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(230,201,146,.24);border-radius:26px;padding:18px;box-shadow:0 24px 60px -20px rgba(0,0,0,.6)}
 .wa-proof-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:.78rem;font-weight:700;color:var(--cream)}
 .wa-proof-head i{font-style:normal;background:rgba(37,211,102,.2);color:#6df09c;padding:3px 10px;border-radius:99px;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em}
-.wa-proof img{width:100%;border-radius:16px;aspect-ratio:4/5;object-fit:cover}
+.wa-proof img{width:100%;height:auto;border-radius:16px}
 
 @media (max-width:960px){
   .topbar-inner span b{display:none}
