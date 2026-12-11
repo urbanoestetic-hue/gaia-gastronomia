@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gaia Gastronomia · Buffet para Casamentos, Aniversários e Eventos Corporativos</title>
+<meta name="description" content="Gaia Gastronomia — você idealiza, nós realizamos. Buffet autoral para casamentos, aniversários, eventos corporativos e degustações. Mesas de frios, finger food, ilhas quentes e doces finos.">
+<meta property="og:title" content="Gaia Gastronomia · Você idealiza, nós realizamos">
+<meta property="og:description" content="Buffet autoral para casamentos, aniversários e eventos corporativos.">
+<meta property="og:image" content="assets/img/casamento-luzes.jpg">
+<meta name="theme-color" content="#0d241b">
+<link rel="icon" href="assets/img/logo-gaia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="pre-inner">
+    <img src="assets/img/logo-gaia-transparent.png" alt="Gaia Via Gastronomia" class="pre-logo-img">
+    <div class="pre-bar"><span></span></div>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span>✦ Agenda aberta para Casamentos, Aniversários &amp; Corporativo · <b>Degustação personalizada sob agendamento</b></span>
+    <a href="#" class="wa-link">Consultar minha data →</a>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand" aria-label="Gaia Via Gastronomia">
+    <img src="assets/img/logo-gaia-transparent.png" alt="Gaia Via Gastronomia" class="brand-full">
+  </a>
+  <nav class="menu" id="menu">
+    <a href="#sobre">Essência</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#galeria">Portfólio</a>
+    <a href="#depoimentos">Elogios</a>
+    <a href="#faq">Dúvidas</a>
+    <a href="#orcamento" class="btn btn-gold btn-sm">Simular meu evento</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <svg class="leaf leaf-1" viewBox="0 0 200 200"><path d="M100 10C40 60 30 140 100 190 170 140 160 60 100 10Z M100 10 V190" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  <svg class="leaf leaf-2" viewBox="0 0 200 200"><path d="M100 10C40 60 30 140 100 190 170 140 160 60 100 10Z M100 10 V190" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+  <div class="hero-content">
+    <span class="eyebrow reveal">✦ Buffet &amp; Gastronomia Autoral</span>
+    <h1 class="reveal">
+      Você <em>idealiza</em>,<br>
+      nós <span class="script-word">realizamos.</span>
+    </h1>
+    <p class="hero-lead reveal">Do encanto dos casamentos às celebrações corporativas, cada evento é único — e cada mesa é desenhada para ser lembrada, fotografada e comentada.</p>
+    <div class="hero-cta reveal">
+      <a href="#orcamento" class="btn btn-gold magnetic">Montar meu evento <span>→</span></a>
+      <a href="#galeria" class="btn btn-ghost magnetic">Ver nossas mesas</a>
+    </div>
+    <div class="hero-stats reveal">
+      <div><strong data-count="2088">0</strong><span>seguidores apaixonados</span></div>
+      <div><strong data-count="212">0</strong><span>mesas publicadas</span></div>
+      <div><strong data-count="100" data-suffix="%">0</strong><span>autoral &amp; sob medida</span></div>
+    </div>
+    <div class="story-bar reveal" aria-label="Destaques Gaia">
+      <button type="button" class="story-pill" data-story="0"><span class="sp-ring"><img src="assets/img/casamento-luzes.jpg" alt=""></span><small>Casamentos</small></button>
+      <button type="button" class="story-pill" data-story="1"><span class="sp-ring"><img src="assets/img/bolo-60.jpg" alt=""></span><small>Aniversários</small></button>
+      <button type="button" class="story-pill" data-story="2"><span class="sp-ring"><img src="assets/img/equipe-salao.jpg" alt=""></span><small>Corporativo</small></button>
+      <button type="button" class="story-pill" data-story="3"><span class="sp-ring"><img src="assets/img/brie-amendoas.jpg" alt=""></span><small>Degustação</small></button>
+      <span class="story-tip">← toque nos destaques</span>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="col col-up">
+      <img src="assets/img/mesa-imperial.jpg" alt=""><img src="assets/img/casamento-luzes.jpg" alt=""><img src="assets/img/brie-amendoas.jpg" alt=""><img src="assets/img/figos.jpg" alt="">
+      <img src="assets/img/mesa-imperial.jpg" alt=""><img src="assets/img/casamento-luzes.jpg" alt=""><img src="assets/img/brie-amendoas.jpg" alt=""><img src="assets/img/figos.jpg" alt="">
+    </div>
+    <div class="col col-down">
+      <img src="assets/img/buffet-verde.jpg" alt=""><img src="assets/img/folhado-damasco.jpg" alt=""><img src="assets/img/frutas-tropicais.jpg" alt=""><img src="assets/img/sobremesas-flores.jpg" alt="">
+      <img src="assets/img/buffet-verde.jpg" alt=""><img src="assets/img/folhado-damasco.jpg" alt=""><img src="assets/img/frutas-tropicais.jpg" alt=""><img src="assets/img/sobremesas-flores.jpg" alt="">
+    </div>
+    <div class="col col-up slow">
+      <img src="assets/img/buffet-rustico.jpg" alt=""><img src="assets/img/canapes.jpg" alt=""><img src="assets/img/mesa-posta.jpg" alt=""><img src="assets/img/charcutaria.jpg" alt="">
+      <img src="assets/img/buffet-rustico.jpg" alt=""><img src="assets/img/canapes.jpg" alt=""><img src="assets/img/mesa-posta.jpg" alt=""><img src="assets/img/charcutaria.jpg" alt="">
+    </div>
+    <div class="hero-badge">
+      <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#circ">• CASAMENTOS • ANIVERSÁRIOS • CORPORATIVO • DEGUSTAÇÃO </textPath></text></svg>
+      <span>G</span>
+    </div>
+  </div>
+  <a href="#sobre" class="scroll-hint"><span></span>role</a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span>Mesa de Frios Cenográfica</span><i>✦</i><span>Finger Food Autoral</span><i>✦</i><span>Ilhas Quentes</span><i>✦</i><span>Doces Finos</span><i>✦</i><span>Queijos Nobres</span><i>✦</i><span>Drinks &amp; Sucos</span><i>✦</i><span>Eventos Corporativos</span><i>✦</i><span>Degustação Exclusiva</span><i>✦</i>
+    <span>Mesa de Frios Cenográfica</span><i>✦</i><span>Finger Food Autoral</span><i>✦</i><span>Ilhas Quentes</span><i>✦</i><span>Doces Finos</span><i>✦</i><span>Queijos Nobres</span><i>✦</i><span>Drinks &amp; Sucos</span><i>✦</i><span>Eventos Corporativos</span><i>✦</i><span>Degustação Exclusiva</span><i>✦</i>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="about section" id="sobre">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="am-main"><img src="assets/img/mesa-imperial.jpg" alt="Mesa imperial Gaia Via Gastronomia decorada com arranjo tropical e queijos nobres"></div>
+      <div class="am-float am-1"><img src="assets/img/brie-amendoas.jpg" alt="Brie folhado com amêndoas e morangos"></div>
+      <div class="am-float am-2"><img src="assets/img/buffet-verde.jpg" alt="Mesa botânica Gaia"></div>
+      <div class="am-seal"><img src="assets/img/logo-gaia-transparent.png" alt="Gaia"><small>desde a primeira mesa,<br>feito com alma</small></div>
+    </div>
+    <div class="about-text">
+      <span class="eyebrow dark reveal">Nossa essência</span>
+      <h2 class="reveal">Gastronomia que <em>nasce da terra</em> e vira memória.</h2>
+      <p class="reveal">Gaia é a mãe-terra — e é dela que vem a nossa inspiração. Ingredientes frescos, folhagens naturais, madeira, cristal e muita cor compõem mesas que parecem cenário de revista, mas com sabor de comida feita com afeto.</p>
+      <p class="reveal">Cuidamos de cada detalhe: do cardápio pensado para o seu público à montagem cenográfica, da equipe uniformizada ao último brinde. Você só precisa aproveitar.</p>
+      <ul class="pillars reveal">
+        <li><span>🌿</span><div><b>Estética botânica</b><small>Mesas cenográficas com folhagens, flores e madeira</small></div></li>
+        <li><span>🧀</span><div><b>Ingredientes nobres</b><small>Queijos especiais, frios selecionados e frutas frescas</small></div></li>
+        <li><span>🤍</span><div><b>Atendimento próximo</b><small>Do briefing ao último convidado, lado a lado com você</small></div></li>
+      </ul>
+      <a href="#orcamento" class="btn btn-dark magnetic reveal">Quero uma mesa assim</a>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTOS -->
+<section class="events section" id="eventos">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow reveal">O que realizamos</span>
+      <h2 class="reveal">Um buffet para cada <em>capítulo</em> da sua história</h2>
+      <p class="reveal">Quatro especialidades, um mesmo cuidado. Escolha a sua e descubra como transformamos ocasiões em experiências.</p>
+    </div>
+    <div class="event-grid">
+      <article class="event-card tilt reveal">
+        <img src="assets/img/casamento-luzes.jpg" alt="Buffet de casamento com folhagens suspensas e luzes">
+        <div class="ec-body">
+          <span class="ec-num">01</span>
+          <h3>Casamentos</h3>
+          <p>Coquetéis, jantares e mesas cenográficas que combinam com a decoração e encantam do “sim” à pista.</p>
+          <a href="#orcamento" data-event="Casamento" class="ec-link">Orçar casamento →</a>
+        </div>
+      </article>
+      <article class="event-card tilt reveal">
+        <img src="assets/img/bolo-60.jpg" alt="Bolo de aniversário de 60 anos decorado com flores">
+        <div class="ec-body">
+          <span class="ec-num">02</span>
+          <h3>Aniversários</h3>
+          <p>De 15 a 60 anos (ou mais!): festas intimistas ou grandiosas com cardápio do jeitinho do aniversariante.</p>
+          <a href="#orcamento" data-event="Aniversário" class="ec-link">Orçar aniversário →</a>
+        </div>
+      </article>
+      <article class="event-card tilt reveal">
+        <img src="assets/img/equipe-salao.jpg" alt="Equipe Gaia servindo em evento corporativo">
+        <div class="ec-body">
+          <span class="ec-num">03</span>
+          <h3>Corporativo</h3>
+          <p>Inaugurações, lançamentos, coffee breaks e confraternizações que traduzem a imagem da sua marca.</p>
+          <a href="#orcamento" data-event="Corporativo" class="ec-link">Orçar evento corporativo →</a>
+        </div>
+      </article>
+      <article class="event-card tilt reveal">
+        <img src="assets/img/figos.jpg" alt="Bruschettas de figo com queijo">
+        <div class="ec-body">
+          <span class="ec-num">04</span>
+          <h3>Degustação</h3>
+          <p>Prove antes de decidir. Uma experiência sensorial para escolher cada sabor do seu cardápio com calma.</p>
+          <a href="#orcamento" data-event="Degustação" class="ec-link">Agendar degustação →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CARDAPIO -->
+<section class="menu-sec section" id="cardapio">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow dark reveal">Experiências gastronômicas</span>
+      <h2 class="reveal">Monte seu <em>cardápio dos sonhos</em></h2>
+    </div>
+    <div class="tabs reveal" role="tablist">
+      <button class="tab active" data-tab="frios">Frios &amp; Queijos</button>
+      <button class="tab" data-tab="finger">Finger Food</button>
+      <button class="tab" data-tab="quente">Ilhas Quentes</button>
+      <button class="tab" data-tab="doces">Doces &amp; Frutas</button>
+      <button class="tab" data-tab="bebidas">Bebidas</button>
+    </div>
+
+    <div class="tab-panel active" data-panel="frios">
+      <div class="tp-media"><img src="assets/img/frios-board.jpg" alt="Tábua de frios"><img src="assets/img/tabua-queijos.jpg" alt="Tábua de queijos"></div>
+      <div class="tp-text">
+        <h3>Mesa de Frios &amp; Queijos</h3>
+        <p>Nossa assinatura. Uma composição farta e cenográfica que vira o ponto de encontro da festa.</p>
+        <ul class="dish-list">
+          <li><b>Brie assado</b><span>com amêndoas, damascos e frutas vermelhas</span></li>
+          <li><b>Seleção de queijos</b><span>gorgonzola, gouda, parmesão, provolone e queijos coloniais</span></li>
+          <li><b>Charcutaria</b><span>presunto cru, salame italiano, copa e lombo defumado</span></li>
+          <li><b>Pães artesanais</b><span>focaccias, grissinis, torradas e crackers</span></li>
+          <li><b>Acompanhamentos</b><span>geleias, mel, castanhas, uvas e morangos</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="finger">
+      <div class="tp-media"><img src="assets/img/canapes.jpg" alt="Canapés finos"><img src="assets/img/nachos-guacamole.jpg" alt="Shots de guacamole com nachos"></div>
+      <div class="tp-text">
+        <h3>Finger Food &amp; Canapés</h3>
+        <p>Pequenas obras de arte servidas em bandejas ou mesas — práticas, elegantes e irresistíveis.</p>
+        <ul class="dish-list">
+          <li><b>Bruschetta de figo</b><span>com queijo cremoso e redução de balsâmico</span></li>
+          <li><b>Shots de guacamole</b><span>com tortilhas crocantes</span></li>
+          <li><b>Ceviche em copinho</b><span>peixe branco, limão e pimenta</span></li>
+          <li><b>Salmão curado</b><span>com gergelim e cream cheese</span></li>
+          <li><b>Tartelettes &amp; mini cestinhas</b><span>recheios doces e salgados</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="quente">
+      <div class="tp-media"><img src="assets/img/ilha-quente.jpg" alt="Ilha quente com carnes"><img src="assets/img/ceviche-rosbife.jpg" alt="Rosbife fatiado"></div>
+      <div class="tp-text">
+        <h3>Ilhas Quentes</h3>
+        <p>Estações rústicas e aconchegantes para servir pratos quentes com sabor e apresentação impecáveis.</p>
+        <ul class="dish-list">
+          <li><b>Rosbife ao ponto</b><span>fatiado na hora, com molhos da casa</span></li>
+          <li><b>Mini espetinhos</b><span>carnes nobres grelhadas</span></li>
+          <li><b>Folhados &amp; quiches</b><span>massa crocante, recheios artesanais</span></li>
+          <li><b>Batatas rústicas</b><span>com alecrim e flor de sal</span></li>
+          <li><b>Risotos &amp; massas</b><span>finalizados à vista dos convidados</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="doces">
+      <div class="tp-media"><img src="assets/img/fondue.jpg" alt="Fondue de chocolate com morangos"><img src="assets/img/sobremesas-flores.jpg" alt="Sobremesas em taças"></div>
+      <div class="tp-text">
+        <h3>Doces &amp; Frutas</h3>
+        <p>O final feliz que todo mundo fotografa: doces finos, sobremesas em taça e cascatas de frutas.</p>
+        <ul class="dish-list">
+          <li><b>Fondue de chocolate</b><span>com espetinhos de morango e frutas</span></li>
+          <li><b>Sobremesas em taça</b><span>pavês, mousses e cheesecakes</span></li>
+          <li><b>Mesa tropical</b><span>coco, caju, uvas, kiwi e frutas da estação</span></li>
+          <li><b>Docinhos finos</b><span>apresentados em suportes dourados</span></li>
+          <li><b>Bolos personalizados</b><span>para aniversários e casamentos</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="tab-panel" data-panel="bebidas">
+      <div class="tp-media"><img src="assets/img/sucos.jpg" alt="Suqueiras com sucos naturais"><img src="assets/img/cristais.jpg" alt="Cristais"></div>
+      <div class="tp-text">
+        <h3>Bebidas &amp; Drinks</h3>
+        <p>Suqueiras de vidro, cristais e drinks refrescantes para acompanhar cada momento.</p>
+        <ul class="dish-list">
+          <li><b>Sucos naturais</b><span>laranja, melancia, limão com hortelã</span></li>
+          <li><b>Águas saborizadas</b><span>com frutas e ervas frescas</span></li>
+          <li><b>Drinks autorais</b><span>com e sem álcool</span></li>
+          <li><b>Café especial</b><span>para coffee breaks e encerramento</span></li>
+          <li><b>Estação de espumante</b><span>para brindes inesquecíveis</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BIG QUOTE / PARALLAX -->
+<section class="parallax">
+  <div class="parallax-imgs">
+    <img src="assets/img/buffet-jardim.jpg" alt=""><img src="assets/img/casamento-luzes.jpg" alt=""><img src="assets/img/buffet-rustico.jpg" alt="">
+  </div>
+  <div class="parallax-overlay">
+    <p class="reveal">“Comida boa alimenta.<br><em>Comida bonita</em> emociona.”</p>
+    <span class="reveal">— Gaia Gastronomia</span>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="gallery section" id="galeria">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Portfólio</span>
+      <h2 class="reveal">Mesas que <em>param</em> a festa</h2>
+      <p class="reveal">Clique em qualquer foto para ampliar.</p>
+    </div>
+    <div class="filters reveal">
+      <button class="filter active" data-filter="all">Todas</button>
+      <button class="filter" data-filter="casamento">Casamentos</button>
+      <button class="filter" data-filter="aniversario">Aniversários</button>
+      <button class="filter" data-filter="corporativo">Corporativo</button>
+      <button class="filter" data-filter="gastronomia">Gastronomia</button>
+    </div>
+    <div class="masonry" id="masonry"></div>
+  </div>
+</section>
+
+<!-- PROCESSO -->
+<section class="process section" id="processo">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow dark reveal">Como funciona</span>
+      <h2 class="reveal">Do primeiro “oi” ao <em>último brinde</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="step-n">1</span><h4>Briefing</h4><p>Conversamos sobre o seu evento, estilo, número de convidados e orçamento.</p></div>
+      <div class="step reveal"><span class="step-n">2</span><h4>Proposta &amp; Degustação</h4><p>Cardápio sob medida e uma degustação para você provar cada detalhe.</p></div>
+      <div class="step reveal"><span class="step-n">3</span><h4>Planejamento</h4><p>Alinhamos montagem, horários, equipe e decoração das mesas com seus fornecedores.</p></div>
+      <div class="step reveal"><span class="step-n">4</span><h4>O grande dia</h4><p>Montagem cenográfica, equipe uniformizada e serviço impecável. Você só aproveita.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="clients">
+  <div class="container">
+    <p class="reveal">Marcas e espaços que já celebraram com a Gaia</p>
+    <div class="client-row reveal">
+      <span class="cl cl-pormade">Pormade</span>
+      <span class="cl cl-jb">JORGE BISCHOFF</span>
+      <span class="cl cl-sonora">Sonora</span>
+      <span class="cl cl-show">Show Room Móvel</span>
+    </div>
+    <div class="corp-strip reveal">
+      <img src="assets/img/pormade.jpg" alt="Evento Pormade Show Room Móvel">
+      <img src="assets/img/jorge-bischoff.jpg" alt="Evento na loja Jorge Bischoff">
+      <img src="assets/img/corporativo-sonora.jpg" alt="Evento corporativo Sonora">
+      <img src="assets/img/convidados.jpg" alt="Convidados se servindo no buffet">
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="testimonials section" id="depoimentos">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow reveal">Quem provou, conta</span>
+      <h2 class="reveal">Elogios que chegam <em>no dia seguinte</em></h2>
+    </div>
+    <div class="t-layout">
+      <div class="t-slider reveal">
+        <div class="t-track" id="tTrack">
+          <figure class="t-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>“Passando para agradecer mais uma vez pelo excelente trabalho que vocês desempenham!!! Sempre recebemos muuuuitos elogios de tudo que vocês servem.”</blockquote>
+            <figcaption><b>Cliente corporativo recorrente</b><small>Feedback real recebido no WhatsApp · 11:15</small></figcaption>
+          </figure>
+          <figure class="t-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>“O trabalho de vocês é, sem dúvidas, um diferencial para nossos eventos. Até o próximo!”</blockquote>
+            <figcaption><b>Cliente corporativo</b><small>Eventos &amp; inaugurações</small></figcaption>
+          </figure>
+          <figure class="t-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>“A mesa de frios foi o assunto da festa. Todo mundo queria tirar foto antes de comer — e depois ninguém saía de perto!”</blockquote>
+            <figcaption><b>Família da aniversariante</b><small>Celebração de 60 anos</small></figcaption>
+          </figure>
+          <figure class="t-card">
+            <div class="stars">★★★★★</div>
+            <blockquote>“Tudo impecável, do coquetel ao último docinho. A decoração das mesas conversou perfeitamente com o nosso casamento.”</blockquote>
+            <figcaption><b>Noivos</b><small>Casamento ao ar livre</small></figcaption>
+          </figure>
+        </div>
+        <div class="t-nav"><button id="tPrev" aria-label="Anterior">←</button><div class="t-dots" id="tDots"></div><button id="tNext" aria-label="Próximo">→</button></div>
+      </div>
+      <div class="wa-proof reveal">
+        <div class="wa-proof-head"><span>💬 Feedback real no WhatsApp</span><i>verificado</i></div>
+        <img src="assets/img/depoimento-whatsapp.jpg" alt="Print real de cliente elogiando o Buffet Gaia Gastronomia no WhatsApp">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORCAMENTO / SIMULADOR -->
+<section class="quote section" id="orcamento">
+  <div class="container quote-grid">
+    <div class="quote-intro">
+      <span class="eyebrow reveal">Simulador de evento</span>
+      <h2 class="reveal">Monte seu evento em <em>60 segundos</em></h2>
+      <p class="reveal">Escolha o tipo, o número de convidados e o estilo de serviço. Calculamos uma estimativa de quantidades e enviamos tudo direto para o nosso WhatsApp.</p>
+      <div class="calc-preview reveal" id="calcPreview">
+        <h4>Sugestão para o seu evento</h4>
+        <div class="calc-items">
+          <div><strong id="cSalg">0</strong><span>salgados &amp; canapés</span></div>
+          <div><strong id="cDoce">0</strong><span>doces finos</span></div>
+          <div><strong id="cBeb">0</strong><span>litros de bebidas</span></div>
+          <div><strong id="cEquipe">0</strong><span>profissionais na equipe</span></div>
+        </div>
+        <small>*Estimativa média de referência. O cardápio final é personalizado na proposta.</small>
+      </div>
+    </div>
+    <form class="quote-form reveal" id="quoteForm">
+      <label class="fl">Tipo de evento</label>
+      <div class="chips" id="evChips">
+        <button type="button" class="chip active" data-v="Casamento">💍 Casamento</button>
+        <button type="button" class="chip" data-v="Aniversário">🎂 Aniversário</button>
+        <button type="button" class="chip" data-v="Corporativo">🏢 Corporativo</button>
+        <button type="button" class="chip" data-v="Degustação">🍷 Degustação</button>
+      </div>
+
+      <label class="fl">Convidados: <b id="guestsOut">100</b></label>
+      <input type="range" id="guests" min="20" max="500" step="10" value="100">
+
+      <label class="fl">Estilo de serviço</label>
+      <select id="style">
+        <option value="coquetel">Coquetel volante (finger food)</option>
+        <option value="frios">Mesa de frios cenográfica</option>
+        <option value="completo">Buffet completo com ilhas quentes</option>
+        <option value="coffee">Coffee break / brunch</option>
+      </select>
+
+      <label class="fl">Adicionais</label>
+      <div class="checks">
+        <label><input type="checkbox" value="Mesa de doces" checked><span>Mesa de doces</span></label>
+        <label><input type="checkbox" value="Fondue & frutas"><span>Fondue &amp; frutas</span></label>
+        <label><input type="checkbox" value="Sucos & drinks" checked><span>Sucos &amp; drinks</span></label>
+        <label><input type="checkbox" value="Garçons"><span>Garçons</span></label>
+      </div>
+
+      <div class="row2">
+        <div><label class="fl" for="name">Seu nome</label><input id="name" type="text" placeholder="Como podemos te chamar?" required></div>
+        <div><label class="fl" for="date">Data do evento</label><input id="date" type="date"></div>
+      </div>
+      <label class="fl" for="city">Cidade / local</label>
+      <input id="city" type="text" placeholder="Onde será a celebração?">
+
+      <button type="submit" class="btn btn-gold btn-block magnetic">Enviar pelo WhatsApp <span>→</span></button>
+      <p class="form-note">Resposta rápida · Sem compromisso</p>
+    </form>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="insta section">
+  <div class="container">
+    <div class="insta-head">
+      <div class="ih-profile">
+        <img src="assets/img/logo-gaia.png" alt="">
+        <div><b>@gaiaviagastronomia</b><small>2.088 seguidores · 212 posts</small></div>
+      </div>
+      <a class="btn btn-dark" href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener">Seguir no Instagram</a>
+    </div>
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener"><img src="assets/img/espetos-frutas.jpg" alt=""><span>♥</span></a>
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener"><img src="assets/img/salmao.jpg" alt=""><span>♥</span></a>
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener"><img src="assets/img/mesa-queijos.jpg" alt=""><span>♥</span></a>
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener"><img src="assets/img/doces-canapes.jpg" alt=""><span>♥</span></a>
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener"><img src="assets/img/flores-doces.jpg" alt=""><span>♥</span></a>
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener"><img src="assets/img/talheres.jpg" alt=""><span>♥</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" id="faq">
+  <div class="container faq-grid">
+    <div>
+      <span class="eyebrow dark reveal">Dúvidas frequentes</span>
+      <h2 class="reveal">Tudo o que você <em>precisa saber</em></h2>
+      <p class="reveal">Não encontrou sua resposta? Chama a gente no WhatsApp — respondemos rapidinho.</p>
+      <a href="#" class="btn btn-dark wa-link reveal">Falar com a Gaia</a>
+    </div>
+    <div class="accordion">
+      <details class="reveal" open><summary>Com quanto tempo de antecedência devo reservar?</summary><p>Para casamentos, recomendamos de 6 a 12 meses. Aniversários e eventos corporativos podem ser fechados com algumas semanas — mas datas concorridas esgotam rápido!</p></details>
+      <details class="reveal"><summary>Vocês fazem degustação?</summary><p>Sim! A degustação faz parte da nossa experiência para que você escolha cada item do cardápio com segurança.</p></details>
+      <details class="reveal"><summary>O cardápio pode ser personalizado?</summary><p>Totalmente. Adaptamos sabores, quantidades e apresentação ao seu estilo, ao público e a restrições alimentares (vegetariano, sem glúten, sem lactose).</p></details>
+      <details class="reveal"><summary>A montagem e decoração das mesas está inclusa?</summary><p>Sim. Nossas mesas são cenográficas: utensílios, suportes, madeiras, cristais e folhagens fazem parte da composição.</p></details>
+      <details class="reveal"><summary>Atendem eventos em qualquer local?</summary><p>Atendemos em salões, sítios, espaços ao ar livre, empresas e residências. Consulte a disponibilidade para a sua cidade.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final-cta">
+  <img src="assets/img/casamento-luzes.jpg" alt="" class="fc-bg">
+  <div class="fc-inner">
+    <span class="script">Vamos celebrar?</span>
+    <h2 class="reveal">Sua data pode estar <em>disponível hoje</em>.</h2>
+    <p class="reveal">Garanta a sua antes que alguém garanta primeiro.</p>
+    <div class="hero-cta center reveal">
+      <a href="#orcamento" class="btn btn-gold magnetic">Solicitar orçamento</a>
+      <a href="#" class="btn btn-ghost wa-link magnetic">WhatsApp direto</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contato">
+  <div class="container footer-grid">
+    <div>
+      <div class="f-brand"><img src="assets/img/logo-gaia-transparent.png" alt="Gaia Via Gastronomia" class="f-logo-full"></div>
+      <p>Você idealiza, nós realizamos. Buffet autoral para casamentos, aniversários, eventos corporativos e degustações em São Paulo e região.</p>
+    </div>
+    <div>
+      <h5>Navegue</h5>
+      <a href="#sobre">Nossa essência</a><a href="#eventos">Eventos</a><a href="#cardapio">Cardápio</a><a href="#galeria">Portfólio</a><a href="#orcamento">Simulador</a>
+    </div>
+    <div>
+      <h5>Contato oficial</h5>
+      <a href="#" class="wa-link">WhatsApp · (11) 96419-6729</a>
+      <a href="mailto:emersonnewfast@gmail.com">emersonnewfast@gmail.com</a>
+      <a href="https://www.instagram.com/gaiaviagastronomia/" target="_blank" rel="noopener">@gaiaviagastronomia</a>
+    </div>
+    <div>
+      <h5>Consulte sua data</h5>
+      <p style="font-size:.86rem;margin-bottom:14px;opacity:.75">Receba nosso portfólio completo e disponibilidade direto no seu e-mail ou WhatsApp.</p>
+      <form class="news" onsubmit="event.preventDefault();this.innerHTML='<p style=\'padding:10px 14px;color:#e6c992\'>Recebido! Entraremos em contato 🌿</p>'"><input type="email" placeholder="seu@email.com" required><button aria-label="Enviar">→</button></form>
+    </div>
+  </div>
+  <div class="container f-bottom">
+    <span>© <span id="year"></span> Buffet Gaia Via Gastronomia · Todos os direitos reservados</span>
+    <span>Experiência digital demonstrativa</span>
+  </div>
+</footer>
+
+<a href="#" class="wa-float wa-link" aria-label="Falar no WhatsApp (11) 96419-6729">
+  <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.4.7 4.7 1.9 6.7L3 29l6.8-2.2c1.9 1 4 1.6 6.2 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-2 0-3.9-.6-5.6-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.7 4.8 10.7 10.7S21.9 26.2 16 26.2zm5.9-8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+<button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+
+<!-- STORY MODAL -->
+<div class="story-modal" id="storyModal" aria-hidden="true">
+  <div class="sm-card">
+    <div class="sm-bars" id="smBars"></div>
+    <div class="sm-top">
+      <div class="sm-author"><img src="assets/img/logo-gaia.png" alt=""><b id="smTitle">Casamentos</b><small>@gaiaviagastronomia</small></div>
+      <button class="sm-close" id="smClose" aria-label="Fechar">×</button>
+    </div>
+    <img id="smImg" src="assets/img/casamento-luzes.jpg" alt="">
+    <div class="sm-foot">
+      <p id="smCap"></p>
+      <a href="#orcamento" id="smCta" class="btn btn-gold btn-sm">Quero no meu evento →</a>
+    </div>
+    <button class="sm-zone sm-prev" id="smPrev" aria-label="Story anterior"></button>
+    <button class="sm-zone sm-next" id="smNext" aria-label="Próximo story"></button>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="Fechar">×</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Anterior">‹</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-next" id="lbNext" aria-label="Próxima">›</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
