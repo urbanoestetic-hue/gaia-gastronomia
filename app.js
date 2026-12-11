@@ -121,7 +121,7 @@ const G = [
   ['talheres', 'casamento', 'Detalhes da montagem'],
   ['mesa-queijos', 'gastronomia', 'Mesa de queijos'],
   ['ceviche-rosbife', 'gastronomia', 'Ceviche & rosbife'],
-  ['petiscos-rusticos', 'gastronomia', 'Petiscos rústicos'],
+  ['antepastos-mesa', 'gastronomia', 'Antepastos & pães rústicos'],
 ];
 const mas = document.getElementById('masonry');
 mas.innerHTML = G.map(([f, c, cap], i) =>
@@ -267,3 +267,10 @@ document.getElementById('smPrev').onclick = () => nextStory(-1);
 document.getElementById('smNext').onclick = () => nextStory(1);
 smCta.onclick = () => { setEv(STORIES[sGroup].ev); closeStory(); };
 sm.addEventListener('click', e => { if (e.target === sm) closeStory(); });
+
+addEventListener('keydown', e => {
+  if (!sm.classList.contains('open')) return;
+  if (e.key === 'Escape') closeStory();
+  if (e.key === 'ArrowRight') nextStory(1);
+  if (e.key === 'ArrowLeft') nextStory(-1);
+});

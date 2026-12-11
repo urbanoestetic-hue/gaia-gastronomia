@@ -444,3 +444,7 @@ body.has-scrolled .topbar{transform:translateY(-100%)}
   .topbar-inner a{display:none}
   .story-tip{display:none}
 }
+
+.footer{padding-bottom:44px}
+.f-bottom{padding-right:86px}
+@media (max-width:600px){.f-bottom{padding-right:0;padding-bottom:50px}}
